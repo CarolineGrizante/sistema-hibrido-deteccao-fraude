@@ -20,7 +20,7 @@ This project proposes a layered approach (**Defense in Depth**):
 3. **Data Privacy:** Masking and cryptographic hashing of sensitive data during the feature engineering stage.
 
 <div align="center">
-  <img src="DeteccaoFraudeIA/Hash.png" alt="Data anonymization via hashing" width="450">
+  <img src="DeteccaoFraudeIA/HashEn.jpeg" alt="Data anonymization via hashing" width="450">
 </div>
 
 ---
